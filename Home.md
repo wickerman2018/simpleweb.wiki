@@ -18,3 +18,4 @@ Welcome to the simpleweb wiki!
 * [A Guide to Java Enums](https://www.baeldung.com/a-guide-to-java-enums)
 * [Bitwise & vs Logical && Operators](https://www.baeldung.com/java-bitwise-vs-logical-and)
 * [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
+* [A Guide to System.exit()](https://www.baeldung.com/java-system-exit)
