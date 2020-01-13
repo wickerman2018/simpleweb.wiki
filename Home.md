@@ -29,6 +29,10 @@ Welcome to the simpleweb wiki!
 * [Converting Java String to Double](https://www.baeldung.com/java-string-to-double)
 * [Check If a String Contains Multiple Keywords](https://www.baeldung.com/string-contains-multiple-words)
 * [Java toString() Method](https://www.baeldung.com/java-tostring)
+* [Introduction to the Java 8 Date/Time API](https://www.baeldung.com/java-8-date-time-intro)
+* [A Guide to SimpleDateFormat](https://www.baeldung.com/java-simple-date-format)
+* [Convert between String and Timestamp](https://www.baeldung.com/java-string-to-timestamp)
+* [Convert String to Date in Java](https://www.baeldung.com/java-string-to-date)
 
 ## Spring Boot tutorial
 ### Basic Spring Boot
