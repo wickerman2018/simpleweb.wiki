@@ -4,6 +4,7 @@ Welcome to the simpleweb wiki!
 
 ## Java tutorial
 ### Basic Java
+
 * [Java ‘Hello World’ Example](https://www.baeldung.com/java-hello-world)
 * [Introduction to Basic Syntax in Java](https://www.baeldung.com/java-syntax)
 * [Java main() Method Explained](https://www.baeldung.com/java-main-method)
@@ -19,3 +20,34 @@ Welcome to the simpleweb wiki!
 * [Bitwise & vs Logical && Operators](https://www.baeldung.com/java-bitwise-vs-logical-and)
 * [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
 * [A Guide to System.exit()](https://www.baeldung.com/java-system-exit)
+
+## Spring Boot tutorial
+### Basic Spring Boot
+
+* [Spring Boot Tutorial – Bootstrap a Simple Application](https://www.baeldung.com/spring-boot-start)
+* [Intro to Spring Boot Starters](https://www.baeldung.com/spring-boot-starters)
+* [Configure a Spring Boot Web Application](https://www.baeldung.com/spring-boot-application-configuration)
+* [Migrating from Spring to Spring Boot](https://www.baeldung.com/spring-boot-migration)
+* [Spring RequestMapping](https://www.baeldung.com/spring-requestmapping)
+* [The Spring @Controller and @RestController Annotations](https://www.baeldung.com/spring-controller-vs-restcontroller)
+* [Build a REST API with Spring and Java Config](https://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
+* [Bootstrap a Web Application with Spring 5](https://www.baeldung.com/bootstraping-a-web-application-with-spring-and-java-based-configuration)
+
+### View template in Spring Boot
+
+* [Introduction to Using Thymeleaf in Spring](https://www.baeldung.com/thymeleaf-in-spring-mvc)
+* [Template Engines for Spring](https://www.baeldung.com/spring-template-engines)
+* [Spring Boot CRUD Application with Thymeleaf](https://www.baeldung.com/spring-boot-crud-thymeleaf)
+
+### Spring Boot Security
+
+* [Spring Security Form Login](https://www.baeldung.com/spring-security-login)
+* [Spring Security with Maven](https://www.baeldung.com/spring-security-with-maven)
+* [Spring Security Registration Tutorial](https://www.baeldung.com/spring-security-registration)
+
+### Spring boot work with database
+
+* [Introduction to Spring Data JPA](https://www.baeldung.com/the-persistence-layer-with-spring-data-jpa)
+* [Spring Data Annotations](https://www.baeldung.com/spring-data-annotations)
+* [Introduction to Spring Data REST](https://www.baeldung.com/spring-data-rest-intro)
+* [Spring Data Web Support](https://www.baeldung.com/spring-data-web-support)
