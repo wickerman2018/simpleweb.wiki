@@ -21,6 +21,15 @@ Welcome to the simpleweb wiki!
 * [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
 * [A Guide to System.exit()](https://www.baeldung.com/java-system-exit)
 
+### Java work with string, date, etc.
+
+* [Common String Operations in Java](https://www.baeldung.com/java-string-operations)
+* [Get Substring from String in Java](https://www.baeldung.com/java-substring)
+* [How to Reverse a String in Java](https://www.baeldung.com/java-reverse-string)
+* [Converting Java String to Double](https://www.baeldung.com/java-string-to-double)
+* [Check If a String Contains Multiple Keywords](https://www.baeldung.com/string-contains-multiple-words)
+* [Java toString() Method](https://www.baeldung.com/java-tostring)
+
 ## Spring Boot tutorial
 ### Basic Spring Boot
 
@@ -51,3 +60,4 @@ Welcome to the simpleweb wiki!
 * [Spring Data Annotations](https://www.baeldung.com/spring-data-annotations)
 * [Introduction to Spring Data REST](https://www.baeldung.com/spring-data-rest-intro)
 * [Spring Data Web Support](https://www.baeldung.com/spring-data-web-support)
+* [Spring Boot With H2 Database](https://www.baeldung.com/spring-boot-h2-database)
