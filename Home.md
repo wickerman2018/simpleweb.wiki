@@ -65,3 +65,7 @@ Welcome to the simpleweb wiki!
 * [Introduction to Spring Data REST](https://www.baeldung.com/spring-data-rest-intro)
 * [Spring Data Web Support](https://www.baeldung.com/spring-data-web-support)
 * [Spring Boot With H2 Database](https://www.baeldung.com/spring-boot-h2-database)
+* [Hibernate One to Many Annotation Tutorial](https://www.baeldung.com/hibernate-one-to-many)
+* [Working with Relationships in Spring Data REST](https://www.baeldung.com/spring-data-rest-relationships)
+* [Mapping a Single Entity to Multiple Tables in JPA](https://www.baeldung.com/jpa-mapping-single-entity-to-multiple-tables)
+* [Binding a List in Thymeleaf](https://www.baeldung.com/thymeleaf-list)
