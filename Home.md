@@ -34,6 +34,15 @@ Welcome to the simpleweb wiki!
 * [Convert between String and Timestamp](https://www.baeldung.com/java-string-to-timestamp)
 * [Convert String to Date in Java](https://www.baeldung.com/java-string-to-date)
 
+### Java collections
+
+* [Guide to the Java ArrayList](https://www.baeldung.com/java-arraylist)
+* [Java – Get Random Item/Element From a List](https://www.baeldung.com/java-random-list-element)
+* [The Java File Class](https://www.baeldung.com/java-io-file)
+* [Guide to Java OutputStream](https://www.baeldung.com/java-outputstream)
+* [Java FileWriter](https://www.baeldung.com/java-filewriter)
+* []()
+
 ## Spring Boot tutorial
 ### Basic Spring Boot
 
@@ -54,18 +63,54 @@ Welcome to the simpleweb wiki!
 
 ### Spring Boot Security
 
+* [Spring Boot Security Auto-Configuration](https://www.baeldung.com/spring-boot-security-autoconfiguration)
 * [Spring Security Form Login](https://www.baeldung.com/spring-security-login)
 * [Spring Security with Maven](https://www.baeldung.com/spring-security-with-maven)
 * [Spring Security Registration Tutorial](https://www.baeldung.com/spring-security-registration)
+* [Introduction to Spring Method Security](https://www.baeldung.com/spring-security-method-security)
+* [Spring Security – Roles and Privileges](https://www.baeldung.com/role-and-privilege-for-spring-security-registration)
+* [Spring Security Expressions – hasRole Example](https://www.baeldung.com/spring-security-expressions-basic)
+* [Spring Security – security none, filters none, access permitAll](https://www.baeldung.com/security-none-filters-none-access-permitAll)
 
-### Spring boot work with database
+### Spring boot persistence
 
 * [Introduction to Spring Data JPA](https://www.baeldung.com/the-persistence-layer-with-spring-data-jpa)
 * [Spring Data Annotations](https://www.baeldung.com/spring-data-annotations)
+* [Defining JPA Entities](https://www.baeldung.com/jpa-entities)
+* [Default Column Values in JPA](https://www.baeldung.com/jpa-default-column-values)
+* [Persisting Enums in JPA](https://www.baeldung.com/jpa-persisting-enums-in-jpa)
+* [Mapping Entity Class Names to SQL Table Names with JPA](https://www.baeldung.com/jpa-entity-table-names)
+* [Many-To-Many Relationship in JPA](https://www.baeldung.com/jpa-many-to-many)
+* [One-to-One Relationship in JPA](https://www.baeldung.com/jpa-one-to-one)
+* [JPA Join Types](https://www.baeldung.com/jpa-join-types)
+* [Types of SQL Joins](https://www.baeldung.com/sql-joins)
+* [INSERT Statement in JPA](https://www.baeldung.com/jpa-insert)
+* [Spring Data JPA @Query](https://www.baeldung.com/spring-data-jpa-query)
+* [JPA Query Parameters Usage](https://www.baeldung.com/jpa-query-parameters)
+* [Sorting with JPA](https://www.baeldung.com/jpa-sort)
+* [JPA Attribute Converters](https://www.baeldung.com/jpa-attribute-converters)
+* [JPA Pagination](https://www.baeldung.com/jpa-pagination)
+* [Spring Data – CrudRepository save() Method](https://www.baeldung.com/spring-data-crud-repository-save)
+* [Spring Data JPA – Derived Delete Methods](https://www.baeldung.com/spring-data-jpa-deleteby)
+* [Spring Data JPA Delete and Relationships](https://www.baeldung.com/spring-data-jpa-delete)
+* [Spring Data JPA – Adding a Method in All Repositories](https://www.baeldung.com/spring-data-jpa-method-in-all-repositories)
+* [A Guide to Stored Procedures with JPA](https://www.baeldung.com/jpa-stored-procedures)
+* [JPA Entity Lifecycle Events](https://www.baeldung.com/jpa-entity-lifecycle-events)
+* [Query Entities by Dates and Times with Spring Data JPA](https://www.baeldung.com/spring-data-jpa-query-by-date)
+* [Hibernate – Mapping Date and Time](https://www.baeldung.com/hibernate-date-time)
+
+### Spring boot work with database
+
 * [Introduction to Spring Data REST](https://www.baeldung.com/spring-data-rest-intro)
 * [Spring Data Web Support](https://www.baeldung.com/spring-data-web-support)
+* [Bootstrapping Hibernate 5 with Spring](https://www.baeldung.com/hibernate-5-spring)
+* [The DAO with Spring and Hibernate](https://www.baeldung.com/persistence-layer-with-spring-and-hibernate)
+* [List of In-Memory Databases](https://www.baeldung.com/java-in-memory-databases)
 * [Spring Boot With H2 Database](https://www.baeldung.com/spring-boot-h2-database)
-* [Hibernate One to Many Annotation Tutorial](https://www.baeldung.com/hibernate-one-to-many)
+* [Spring Boot With SQLite](https://www.baeldung.com/spring-boot-sqlite)
 * [Working with Relationships in Spring Data REST](https://www.baeldung.com/spring-data-rest-relationships)
+* [Hibernate One to Many Annotation Tutorial](https://www.baeldung.com/hibernate-one-to-many)
 * [Mapping a Single Entity to Multiple Tables in JPA](https://www.baeldung.com/jpa-mapping-single-entity-to-multiple-tables)
+* [Hibernate Many to Many Annotation Tutorial](https://www.baeldung.com/hibernate-many-to-many)
+* [Introduction to JDBC](https://www.baeldung.com/java-jdbc)
 * [Binding a List in Thymeleaf](https://www.baeldung.com/thymeleaf-list)
