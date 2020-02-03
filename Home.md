@@ -8,6 +8,7 @@ Welcome to the simpleweb wiki!
 * [Java ‘Hello World’ Example](https://www.baeldung.com/java-hello-world)
 * [Introduction to Basic Syntax in Java](https://www.baeldung.com/java-syntax)
 * [Java main() Method Explained](https://www.baeldung.com/java-main-method)
+* [Introduction to Java Primitives](https://www.baeldung.com/java-primitives)
 * [Control Structures in Java](https://www.baeldung.com/java-control-structures)
 * [If-Else Statement in Java](https://www.baeldung.com/java-if-else)
 * [Ternary Operator In Java](https://www.baeldung.com/java-ternary-operator)
@@ -20,6 +21,7 @@ Welcome to the simpleweb wiki!
 * [Bitwise & vs Logical && Operators](https://www.baeldung.com/java-bitwise-vs-logical-and)
 * [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
 * [A Guide to System.exit()](https://www.baeldung.com/java-system-exit)
+* [Guide to Java Packages](https://www.baeldung.com/java-packages)
 
 ### Java work with string, date, etc.
 
@@ -36,6 +38,7 @@ Welcome to the simpleweb wiki!
 
 ### Java collections
 
+
 * [Guide to the Java ArrayList](https://www.baeldung.com/java-arraylist)
 * [Java – Get Random Item/Element From a List](https://www.baeldung.com/java-random-list-element)
 * [Converting Iterator to List](https://www.baeldung.com/java-convert-iterator-to-list)
@@ -47,9 +50,8 @@ Welcome to the simpleweb wiki!
 * [How to Find an Element in a List with Java](https://www.baeldung.com/find-list-element-java)
 * [A Guide to TreeSet in Java](https://www.baeldung.com/java-tree-set)
 * [A Guide to TreeMap in Java](https://www.baeldung.com/java-treemap)
-* [https://www.baeldung.com/java-enum-map](https://www.baeldung.com/java-enum-map)
+* [A Guide to EnumMap](https://www.baeldung.com/java-enum-map)
 * [Converting between an Array and a List in Java](https://www.baeldung.com/convert-array-to-list-and-list-to-array)
-* []()
 
 ### Java Input/output
 
