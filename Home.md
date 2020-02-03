@@ -38,10 +38,24 @@ Welcome to the simpleweb wiki!
 
 * [Guide to the Java ArrayList](https://www.baeldung.com/java-arraylist)
 * [Java – Get Random Item/Element From a List](https://www.baeldung.com/java-random-list-element)
+* [Converting Iterator to List](https://www.baeldung.com/java-convert-iterator-to-list)
+* [Partition a List in Java](https://www.baeldung.com/java-list-split)
+* [Intersection of Two Lists in Java](https://www.baeldung.com/java-lists-intersection)
+* [Copy a List to Another List in Java](https://www.baeldung.com/java-copy-list-to-another)
+* [Ways to Iterate Over a List in Java](https://www.baeldung.com/java-iterate-list)
+* [Add Multiple Items to an Java ArrayList](https://www.baeldung.com/java-add-items-array-list)
+* [How to Find an Element in a List with Java](https://www.baeldung.com/find-list-element-java)
+* [A Guide to TreeSet in Java](https://www.baeldung.com/java-tree-set)
+* [A Guide to TreeMap in Java](https://www.baeldung.com/java-treemap)
+* [https://www.baeldung.com/java-enum-map](https://www.baeldung.com/java-enum-map)
+* [Converting between an Array and a List in Java](https://www.baeldung.com/convert-array-to-list-and-list-to-array)
+* []()
+
+### Java Input/output
+
 * [The Java File Class](https://www.baeldung.com/java-io-file)
 * [Guide to Java OutputStream](https://www.baeldung.com/java-outputstream)
 * [Java FileWriter](https://www.baeldung.com/java-filewriter)
-* []()
 
 ## Spring Boot tutorial
 ### Basic Spring Boot
