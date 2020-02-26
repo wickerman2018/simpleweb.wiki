@@ -36,8 +36,16 @@ Welcome to the simpleweb wiki!
 * [Convert between String and Timestamp](https://www.baeldung.com/java-string-to-timestamp)
 * [Convert String to Date in Java](https://www.baeldung.com/java-string-to-date)
 
-### Java collections
+### OOP in Java
+* [Object-Oriented-Programming Concepts in Java](https://www.baeldung.com/java-oop)
+* [Java Classes and Objects](https://www.baeldung.com/java-classes-objects)
+* [Polymorphism in Java](https://www.baeldung.com/java-polymorphism)
+* [Methods in Java](https://www.baeldung.com/java-methods)
+* [Method Overloading and Overriding in Java](https://www.baeldung.com/java-method-overload-override)
+* [A Guide to Constructors in Java](https://www.baeldung.com/java-constructors)
+* [Java Interfaces](https://www.baeldung.com/java-interfaces)
 
+### Java collections
 
 * [Guide to the Java ArrayList](https://www.baeldung.com/java-arraylist)
 * [Java – Get Random Item/Element From a List](https://www.baeldung.com/java-random-list-element)
