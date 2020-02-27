@@ -84,6 +84,11 @@ Welcome to the simpleweb wiki!
 * [Introduction to Using Thymeleaf in Spring](https://www.baeldung.com/thymeleaf-in-spring-mvc)
 * [Template Engines for Spring](https://www.baeldung.com/spring-template-engines)
 * [Spring Boot CRUD Application with Thymeleaf](https://www.baeldung.com/spring-boot-crud-thymeleaf)
+* [Getting Started with Forms in Spring MVC](https://www.baeldung.com/spring-mvc-form-tutorial)
+* [Quick Guide to Spring Controllers](https://www.baeldung.com/spring-controllers)
+* [Working with Select and Option in Thymeleaf](https://www.baeldung.com/thymeleaf-select-option)
+* [Working with Enums in Thymeleaf](https://www.baeldung.com/thymeleaf-enums)
+* [Spring Path Variables with Thymeleaf](https://www.baeldung.com/spring-thymeleaf-path-variables)
 
 ### Spring Boot Security
 
