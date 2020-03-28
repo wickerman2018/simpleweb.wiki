@@ -43,6 +43,9 @@ Welcome to the simpleweb wiki!
 * [Methods in Java](https://www.baeldung.com/java-methods)
 * [Method Overloading and Overriding in Java](https://www.baeldung.com/java-method-overload-override)
 * [A Guide to Constructors in Java](https://www.baeldung.com/java-constructors)
+* [Java Copy Constructor](https://www.baeldung.com/java-copy-constructor)
+* [The “final” Keyword in Java](https://www.baeldung.com/java-final)
+* [A Guide to the Static Keyword in Java](https://www.baeldung.com/java-static)
 * [Java Interfaces](https://www.baeldung.com/java-interfaces)
 
 ### Java collections
