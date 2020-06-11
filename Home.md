@@ -77,6 +77,7 @@ Welcome to the simpleweb wiki!
 * [Intro to Spring Boot Starters](https://www.baeldung.com/spring-boot-starters)
 * [Configure a Spring Boot Web Application](https://www.baeldung.com/spring-boot-application-configuration)
 * [Migrating from Spring to Spring Boot](https://www.baeldung.com/spring-boot-migration)
+* [Quick Guide to Spring Controllers](https://www.baeldung.com/spring-controllers)
 * [Spring RequestMapping](https://www.baeldung.com/spring-requestmapping)
 * [The Spring @Controller and @RestController Annotations](https://www.baeldung.com/spring-controller-vs-restcontroller)
 * [Build a REST API with Spring and Java Config](https://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
@@ -88,10 +89,15 @@ Welcome to the simpleweb wiki!
 * [Template Engines for Spring](https://www.baeldung.com/spring-template-engines)
 * [Spring Boot CRUD Application with Thymeleaf](https://www.baeldung.com/spring-boot-crud-thymeleaf)
 * [Getting Started with Forms in Spring MVC](https://www.baeldung.com/spring-mvc-form-tutorial)
-* [Quick Guide to Spring Controllers](https://www.baeldung.com/spring-controllers)
+* [Spring with Thymeleaf Pagination for a List](https://www.baeldung.com/spring-thymeleaf-pagination)
+* [Iteration in Thymeleaf](https://www.baeldung.com/thymeleaf-iteration)
 * [Working with Select and Option in Thymeleaf](https://www.baeldung.com/thymeleaf-select-option)
 * [Working with Enums in Thymeleaf](https://www.baeldung.com/thymeleaf-enums)
+* [Working With Arrays in Thymeleaf](https://www.baeldung.com/thymeleaf-arrays)
 * [Spring Path Variables with Thymeleaf](https://www.baeldung.com/spring-thymeleaf-path-variables)
+* [Add CSS and JS to Thymeleaf](https://www.baeldung.com/spring-thymeleaf-css-js)
+* [Conditionals in Thymeleaf](https://www.baeldung.com/spring-thymeleaf-conditionals)
+* [How to Work with Dates in Thymeleaf](https://www.baeldung.com/dates-in-thymeleaf)
 
 ### Spring Boot Security
 
