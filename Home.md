@@ -69,6 +69,7 @@ Welcome to the simpleweb wiki!
 * [The Java File Class](https://www.baeldung.com/java-io-file)
 * [Guide to Java OutputStream](https://www.baeldung.com/java-outputstream)
 * [Java FileWriter](https://www.baeldung.com/java-filewriter)
+* [Java Scanner](https://www.baeldung.com/java-scanner)
 
 ## Spring Boot tutorial
 ### Basic Spring Boot
