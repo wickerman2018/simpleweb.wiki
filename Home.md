@@ -31,6 +31,7 @@ Welcome to the simpleweb wiki!
 * [Converting Java String to Double](https://www.baeldung.com/java-string-to-double)
 * [Check If a String Contains Multiple Keywords](https://www.baeldung.com/string-contains-multiple-words)
 * [Java toString() Method](https://www.baeldung.com/java-tostring)
+* [Array to String Conversions](https://www.baeldung.com/java-array-to-string)
 * [Introduction to the Java 8 Date/Time API](https://www.baeldung.com/java-8-date-time-intro)
 * [A Guide to SimpleDateFormat](https://www.baeldung.com/java-simple-date-format)
 * [Convert between String and Timestamp](https://www.baeldung.com/java-string-to-timestamp)
