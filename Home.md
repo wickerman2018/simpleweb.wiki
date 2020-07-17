@@ -101,6 +101,7 @@ Welcome to the simpleweb wiki!
 * [Add CSS and JS to Thymeleaf](https://www.baeldung.com/spring-thymeleaf-css-js)
 * [Conditionals in Thymeleaf](https://www.baeldung.com/spring-thymeleaf-conditionals)
 * [How to Work with Dates in Thymeleaf](https://www.baeldung.com/dates-in-thymeleaf)
+* [Binding a List in Thymeleaf](https://www.baeldung.com/thymeleaf-list)
 
 ### Spring Boot Security
 
@@ -146,6 +147,7 @@ Welcome to the simpleweb wiki!
 * [Spring Data Web Support](https://www.baeldung.com/spring-data-web-support)
 * [Bootstrapping Hibernate 5 with Spring](https://www.baeldung.com/hibernate-5-spring)
 * [The DAO with Spring and Hibernate](https://www.baeldung.com/persistence-layer-with-spring-and-hibernate)
+* [CrudRepository, JpaRepository, and PagingAndSortingRepository in Spring Data](https://www.baeldung.com/spring-data-repositories)
 * [List of In-Memory Databases](https://www.baeldung.com/java-in-memory-databases)
 * [Spring Boot With H2 Database](https://www.baeldung.com/spring-boot-h2-database)
 * [Spring Boot With SQLite](https://www.baeldung.com/spring-boot-sqlite)
@@ -154,4 +156,3 @@ Welcome to the simpleweb wiki!
 * [Mapping a Single Entity to Multiple Tables in JPA](https://www.baeldung.com/jpa-mapping-single-entity-to-multiple-tables)
 * [Hibernate Many to Many Annotation Tutorial](https://www.baeldung.com/hibernate-many-to-many)
 * [Introduction to JDBC](https://www.baeldung.com/java-jdbc)
-* [Binding a List in Thymeleaf](https://www.baeldung.com/thymeleaf-list)
