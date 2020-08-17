@@ -18,11 +18,12 @@ Welcome to the simpleweb wiki!
 * [Infinite Loops in Java](https://www.baeldung.com/infinite-loops-java)
 * [Void Type in Java](https://www.baeldung.com/java-void-type)
 * [A Guide to Java Enums](https://www.baeldung.com/a-guide-to-java-enums)
-* [Bitwise & vs Logical && Operators](https://www.baeldung.com/java-bitwise-vs-logical-and)
-* [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
 * [A Guide to System.exit()](https://www.baeldung.com/java-system-exit)
 * [Guide to Java Packages](https://www.baeldung.com/java-packages)
 
+* [Java Bitwise Operators](https://www.baeldung.com/java-bitwise-operators)
+* [Bitwise & vs Logical && Operators](https://www.baeldung.com/java-bitwise-vs-logical-and)
+* [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
 ### Java work with string, date, etc.
 
 * [Common String Operations in Java](https://www.baeldung.com/java-string-operations)
@@ -48,6 +49,7 @@ Welcome to the simpleweb wiki!
 * [The “final” Keyword in Java](https://www.baeldung.com/java-final)
 * [A Guide to the Static Keyword in Java](https://www.baeldung.com/java-static)
 * [Java Interfaces](https://www.baeldung.com/java-interfaces)
+* [Access Modifiers in Java](https://www.baeldung.com/java-access-modifiers)
 
 ### Java collections
 
