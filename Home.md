@@ -64,6 +64,7 @@ Welcome to the simpleweb wiki!
 * [A Guide to TreeMap in Java](https://www.baeldung.com/java-treemap)
 * [A Guide to EnumMap](https://www.baeldung.com/java-enum-map)
 * [Converting between an Array and a List in Java](https://www.baeldung.com/convert-array-to-list-and-list-to-array)
+* [Set Operations in Java](https://www.baeldung.com/java-set-operations)
 
 ### Java Input/output
 
