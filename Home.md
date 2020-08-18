@@ -20,10 +20,10 @@ Welcome to the simpleweb wiki!
 * [A Guide to Java Enums](https://www.baeldung.com/a-guide-to-java-enums)
 * [A Guide to System.exit()](https://www.baeldung.com/java-system-exit)
 * [Guide to Java Packages](https://www.baeldung.com/java-packages)
-
 * [Java Bitwise Operators](https://www.baeldung.com/java-bitwise-operators)
 * [Bitwise & vs Logical && Operators](https://www.baeldung.com/java-bitwise-vs-logical-and)
 * [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
+
 ### Java work with string, date, etc.
 
 * [Common String Operations in Java](https://www.baeldung.com/java-string-operations)
@@ -88,6 +88,11 @@ Welcome to the simpleweb wiki!
 * [The Spring @Controller and @RestController Annotations](https://www.baeldung.com/spring-controller-vs-restcontroller)
 * [Build a REST API with Spring and Java Config](https://www.baeldung.com/building-a-restful-web-service-with-spring-and-java-based-configuration)
 * [Bootstrap a Web Application with Spring 5](https://www.baeldung.com/bootstraping-a-web-application-with-spring-and-java-based-configuration)
+* [Model, ModelMap, and ModelView in Spring MVC](https://www.baeldung.com/spring-mvc-model-model-map-model-view)
+* [Spring MVC and the @ModelAttribute Annotation](https://www.baeldung.com/spring-mvc-and-the-modelattribute-annotation)
+* [Spring @RequestParam Annotation](https://www.baeldung.com/spring-request-param)
+* [Spring @Pathvariable Annotation](https://www.baeldung.com/spring-pathvariable)
+* [Spring @RequestParam vs @PathVariable Annotations](https://www.baeldung.com/spring-requestparam-vs-pathvariable)
 
 ### View template in Spring Boot
 
