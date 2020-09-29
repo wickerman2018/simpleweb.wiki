@@ -23,7 +23,7 @@ Welcome to the simpleweb wiki!
 * [Java Bitwise Operators](https://www.baeldung.com/java-bitwise-operators)
 * [Bitwise & vs Logical && Operators](https://www.baeldung.com/java-bitwise-vs-logical-and)
 * [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
-* [The XOR Operator in Java](https://www.baeldung.com/java-xor-operator)
+* [The Modulo Operator in Java](https://www.baeldung.com/modulo-java)
 
 ### Java work with string, date, etc.
 
@@ -37,7 +37,7 @@ Welcome to the simpleweb wiki!
 * [Introduction to the Java 8 Date/Time API](https://www.baeldung.com/java-8-date-time-intro)
 * [A Guide to SimpleDateFormat](https://www.baeldung.com/java-simple-date-format)
 * [Convert between String and Timestamp](https://www.baeldung.com/java-string-to-timestamp)
-* [The Modulo Operator in Java](https://www.baeldung.com/modulo-java)
+* [Convert String to Date in Java](https://www.baeldung.com/java-string-to-date)
 
 ### OOP in Java
 * [Object-Oriented-Programming Concepts in Java](https://www.baeldung.com/java-oop)
