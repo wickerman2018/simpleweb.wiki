@@ -165,3 +165,16 @@ Welcome to the simpleweb wiki!
 * [Hibernate One to Many Annotation Tutorial](https://www.baeldung.com/hibernate-one-to-many)
 * [Hibernate Many to Many Annotation Tutorial](https://www.baeldung.com/hibernate-many-to-many)
 * [Hibernate – Mapping Date and Time](https://www.baeldung.com/hibernate-date-time)
+
+## Miscelanous
+
+* [Guide to System.gc()](https://www.baeldung.com/java-system-gc)
+* [Creating PDF Files in Java](https://www.baeldung.com/java-pdf-creation)
+* [Generating PDF Files Using Thymeleaf](https://www.baeldung.com/thymeleaf-generate-pdf)
+* [PDF Conversions in Java](https://www.baeldung.com/pdf-conversions-java)
+* [MQTT Client in Java](https://www.baeldung.com/java-mqtt-client)
+* [Java Timer](https://www.baeldung.com/java-timer-and-timertask)
+* [Threading Models in Java](https://www.baeldung.com/java-threading-models)
+* [A Guide to the Spring Task Scheduler](https://www.baeldung.com/spring-task-scheduler)
+* [Spring Scheduling Annotations](https://www.baeldung.com/spring-scheduling-annotations)
+* [The @Scheduled Annotation in Spring](https://www.baeldung.com/spring-scheduled-tasks)
