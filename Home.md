@@ -52,6 +52,13 @@ Welcome to the simpleweb wiki!
 * [Java Interfaces](https://www.baeldung.com/java-interfaces)
 * [Access Modifiers in Java](https://www.baeldung.com/java-access-modifiers)
 
+### Arrays in Java
+* [Arrays in Java: A Reference Guide](https://www.baeldung.com/java-arrays-guide)
+* [Varargs in Java](https://www.baeldung.com/java-varargs)
+* [Initializing Arrays in Java](https://www.baeldung.com/java-initialize-array)
+* [Array Operations in Java](https://www.baeldung.com/java-common-array-operations)
+* [Join and Split Arrays and Collections in Java](https://www.baeldung.com/java-join-and-split)
+
 ### Java collections
 
 * [Guide to the Java ArrayList](https://www.baeldung.com/java-arraylist)
