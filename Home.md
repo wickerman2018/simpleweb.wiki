@@ -57,6 +57,11 @@ Welcome to the simpleweb wiki!
 * [Varargs in Java](https://www.baeldung.com/java-varargs)
 * [Initializing Arrays in Java](https://www.baeldung.com/java-initialize-array)
 * [Array Operations in Java](https://www.baeldung.com/java-common-array-operations)
+* [How to Copy an Array in Java](https://www.baeldung.com/java-array-copy)
+* [Removing the First Element of an Array](https://www.baeldung.com/java-array-remove-first-element)
+* [Finding Min/Max in an Array with Java](https://www.baeldung.com/java-array-min-max)
+* [Find Sum and Average in a Java Array](https://www.baeldung.com/java-array-sum-average)
+* [How to Reverse an Array in Java](https://www.baeldung.com/java-invert-array)
 * [Join and Split Arrays and Collections in Java](https://www.baeldung.com/java-join-and-split)
 
 ### Java collections
