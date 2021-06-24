@@ -178,6 +178,20 @@ Welcome to the simpleweb wiki!
 * [Hibernate Many to Many Annotation Tutorial](https://www.baeldung.com/hibernate-many-to-many)
 * [Hibernate – Mapping Date and Time](https://www.baeldung.com/hibernate-date-time)
 
+## Spring Dependency Injection
+
+* [Intro to Inversion of Control and Dependency Injection with Spring](https://www.baeldung.com/inversion-control-and-dependency-injection-in-spring)
+* [Spring Component Scanning](https://www.baeldung.com/spring-component-scanning)
+* [Constructor Dependency Injection in Spring](https://www.baeldung.com/constructor-injection-in-spring)
+* [XML-Based Injection in Spring](https://www.baeldung.com/spring-xml-injection)
+* [Wiring in Spring: @Autowired, @Resource and @Inject](https://www.baeldung.com/spring-annotations-resource-inject-autowire)
+* [@Component vs @Repository and @Service in Spring](https://www.baeldung.com/spring-component-repository-service)
+* [Injecting a Value in a Static Field in Spring](https://www.baeldung.com/spring-inject-static-field)
+* [Spring – Injecting Collections](https://www.baeldung.com/spring-injecting-collections)
+* [Quick Guide to Spring Bean Scopes](https://www.baeldung.com/spring-bean-scopes)
+* [@Lookup Annotation in Spring](https://www.baeldung.com/spring-lookup)
+* [Spring @Primary Annotation](https://www.baeldung.com/spring-primary)
+
 ## Miscelanous
 
 * [Guide to System.gc()](https://www.baeldung.com/java-system-gc)
