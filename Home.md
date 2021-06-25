@@ -233,6 +233,25 @@ Welcome to the simpleweb wiki!
 * [Working with Kotlin and JPA](https://www.baeldung.com/kotlin-jpa)
 * [Spring Boot and Kotlin](https://www.baeldung.com/spring-boot-kotlin)
 
+### Groovy
+
+* [https://www.baeldung.com/groovy-language](https://www.baeldung.com/groovy-language)
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+
+### Scala and Play
+
+* [Introduction to Scala](https://www.baeldung.com/scala-intro)
+* [Introduction To Play In Java](https://www.baeldung.com/java-intro-to-the-play-framework)
+* [Routing In Play Applications in Java](https://www.baeldung.com/routing-in-play)
+* [REST API with Play Framework in Java](https://www.baeldung.com/rest-api-with-play)
+
 ## Infrastructure
 
 * [Reactive Systems in Java](https://www.baeldung.com/java-reactive-systems)
@@ -248,6 +267,8 @@ Welcome to the simpleweb wiki!
 * [A Docker Guide for Java](https://www.baeldung.com/docker-java-api)
 * [Dockerizing a Spring Boot Application](https://www.baeldung.com/dockerizing-spring-boot-application)
 * [Creating Docker Images with Spring Boot](https://www.baeldung.com/spring-boot-docker-images)
+
+
 
 ## Algorithms
 ### Sorting and searching
