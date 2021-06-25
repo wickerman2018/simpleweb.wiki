@@ -233,6 +233,22 @@ Welcome to the simpleweb wiki!
 * [Working with Kotlin and JPA](https://www.baeldung.com/kotlin-jpa)
 * [Spring Boot and Kotlin](https://www.baeldung.com/spring-boot-kotlin)
 
+## Infrastructure
+
+* [Reactive Systems in Java](https://www.baeldung.com/java-reactive-systems)
+* [CRUD Application With React and Spring Boot](https://www.baeldung.com/spring-boot-react-crud)
+* [Spring Security Login Page with React](https://www.baeldung.com/spring-security-login-react)
+* [AngularJS CRUD Application with Spring Data REST](https://www.baeldung.com/angularjs-crud-with-spring-data-rest)
+* [Simple AngularJS Front-End for a REST API](https://www.baeldung.com/angular-js-rest-api)
+* [Form Validation with AngularJS and Spring MVC](https://www.baeldung.com/validation-angularjs-spring-mvc)
+* [Pagination with Spring REST and AngularJS table](https://www.baeldung.com/pagination-with-a-spring-rest-api-and-an-angularjs-table)
+* [Introduction to Vaadin](https://www.baeldung.com/vaadin)
+* [Sample Application with Spring Boot and Vaadin](https://www.baeldung.com/spring-boot-vaadin)
+* [Vue.js Frontend with a Spring Boot Backend](https://www.baeldung.com/spring-boot-vue-js)
+* [A Docker Guide for Java](https://www.baeldung.com/docker-java-api)
+* [Dockerizing a Spring Boot Application](https://www.baeldung.com/dockerizing-spring-boot-application)
+* [Creating Docker Images with Spring Boot](https://www.baeldung.com/spring-boot-docker-images)
+
 ## Algorithms
 ### Sorting and searching
 
